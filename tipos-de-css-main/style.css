@@ -1,0 +1,12 @@
+.container{
+    width:500px;
+    background-color:aliceblue;
+    border-radius:25px;
+    border:solid 3px navy;
+    margin:20px;
+    padding:30px;
+}
+
+.mensagem{
+    color: navy;
+}
